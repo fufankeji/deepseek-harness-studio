@@ -322,6 +322,7 @@ Studio 已支持通过标准 OpenAI-compatible 接口接入本机或局域网中
 | **vLLM** | `http://127.0.0.1:8000/v1` | 连接 vLLM OpenAI-compatible server，填写已加载的模型 ID 和可选 API Key。 |
 | **SGLang** | `http://127.0.0.1:30000/v1` | 连接 SGLang OpenAI-compatible endpoint，填写已启动的模型 ID 和可选 API Key。 |
 | **自定义服务** | 用户填写 | 支持其他兼容 `/v1/chat/completions` 的 HTTP(S) 服务。 |
+| [ReMynd](https://remyndai.com) | macOS 桌面应用，为你和你的 AI Agent 提供本地照相记忆。捕获当前窗口并在 Mac 本地进行语音转录，默认保存在你的电脑上。 | - |
 
 - **普通对话模型**：打开 **设置 → 模型 → 添加本地模型**，直接选择 Ollama、vLLM、SGLang 或 OpenAI-compatible；系统会预填 API Base，并可读取或手填模型 ID，本地 API Key 可选。
 - **本地视觉模型**：从“视觉增强”配置选择 Ollama、vLLM、SGLang 或自定义服务；验证图片成功后才保存配置。
